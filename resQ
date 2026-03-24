@@ -1,0 +1,60 @@
+# Elder Home Rescue
+
+🆘 A mobile application designed to assist elderly users in emergencies by providing quick access to rescue services, location sharing, and nearby help.
+
+---
+
+## Project Description
+Elder Home Rescue is an emergency help app tailored for senior citizens. With one tap, users can trigger an SOS alert, share their location, and connect with nearby rescue services or family contacts. The app also includes an AI assistant for guidance and customizable settings for emergency contacts.
+
+---
+
+## Installation Instructions
+1. Download the latest build (`elder-rescue-app-build.zip`) from this repository.
+2. Extract the files to your local machine.
+3. Install the app on your Android device (APK installation).
+4. Open the app and configure your emergency contacts in **Settings**.
+
+---
+
+## Usage Guide
+- **SOS Button**: Press to send an emergency alert.
+- **My Location**: Share your current location instantly.
+- **Nearby Help**: Find nearby hospitals or rescue services.
+- **AI Assistant**: Get quick guidance during emergencies.
+- **Settings**: Add or update emergency contacts.
+
+---
+
+## Features
+- 🚨 One-tap SOS emergency alert  
+- 📍 Location sharing with contacts  
+- 🏥 Nearby hospital and rescue service finder  
+- 💬 AI assistant for guidance  
+- ⚙️ Customizable settings for contacts  
+
+---
+
+## Contributing
+Contributions are welcome!  
+- Fork the repository  
+- Create a new branch (`feature-xyz`)  
+- Commit your changes  
+- Open a pull request  
+
+Please open an issue first to discuss major changes.
+
+---
+
+## License
+This project is licensed under the **MIT License**.  
+You are free to use, modify, and distribute this project with proper attribution.
+
+---
+
+## Credits & Acknowledgments
+- Developed by **techkoodaram** and contributors.  
+- Special thanks to **shreeksuba02-max** for initial build uploads.  
+- Inspired by the need for accessible emergency tools for elderly users.  
+
+---
